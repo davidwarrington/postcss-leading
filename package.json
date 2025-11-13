@@ -1,13 +1,52 @@
 {
   "name": "postcss-leading",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "PostCSS plugin to use leading instead of line-height",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   },
-  "keywords": [],
-  "author": "",
+  "type": "module",
   "license": "ISC",
-  "packageManager": "pnpm@10.20.0"
+  "homepage": "https://github.com/davidwarrington/postcss-leading",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidwarrington/postcss-leading.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davidwarrington/postcss-leading/issues"
+  },
+  "keywords": [
+    "postcss",
+    "css",
+    "postcss-plugin",
+    "postcss-leading"
+  ],
+  "files": [
+    "dist/*"
+  ],
+  "packageManager": "pnpm@10.20.0",
+  "scripts": {
+    "build": "tsdown",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "prepublishOnly": "pnpm build",
+    "test": "vitest",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@davidwarrington/eslint-config": "^2.5.1",
+    "@davidwarrington/prettier-config": "^2.2.4",
+    "eslint": "^9.39.1",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2",
+    "tsdown": "^0.16.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  },
+  "peerDependencies": {
+    "postcss": "^8.5.6"
+  }
 }
